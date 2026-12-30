@@ -1,11 +1,7 @@
 # Omar Mohamed Elsayed — Cybersecurity Portfolio
 
 Computer Engineering student focused on web application security, penetration testing and red team
-techniques, with 4 months of bug bounty hunting experience and hands-on, lab-based red team training.
-
-Built with AI assistance (Claude) as a study project: generated code and write-ups, reviewed and tested
-by me, and used to practice reading and validating real security tooling and findings rather than taking
-them at face value.
+techniques, with 4 months of bug bounty hunting experience, 23 valid reports on bug crowd, self-hosted programs, and hands-on, lab-based red team training.
 
 ## Repository structure
 
