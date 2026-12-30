@@ -42,3 +42,9 @@ This portfolio showcases my cybersecurity learning, technical documentation, han
 - **GitHub:** [omarMohamed_thm](https://github.com/omarMohamed_thm)
 
 
+
+## Projects
+
+- [Nmap](nmap/)
+- [Security Research](Security-Research/README.md)
+- [Security Tools](Security-Tools/README.md)

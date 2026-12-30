@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "security-tools"
+version = "0.1.0"
+description = "Small, scope-limited tools for authorized web security assessments"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31,<3", "urllib3>=2,<3", "cryptography>=42"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff", "bandit"]
+
+[project.scripts]
+http-analyzer = "http_analyzer.core:main"
+security-headers = "security_headers.core:main"
+cookie-analyzer = "cookie_analyzer.core:main"
+tls-analyzer = "tls_analyzer.core:main"
+tech-detect = "tech_detect.core:main"
+endpoint-analyzer = "endpoint_analyzer.core:main"
+recon-inventory = "recon.core:main"
+config-auditor = "config_auditor.core:main"
+
+[tool.setuptools]
+packages = ["sectools_common", "http_analyzer", "security_headers", "cookie_analyzer", "tls_analyzer", "tech_detect", "endpoint_analyzer", "recon", "config_auditor"]
+
+[tool.setuptools.package-dir]
+sectools_common = "common/sectools_common"
+http_analyzer = "HTTP-Analyzer/http_analyzer"
+security_headers = "Security-Headers/security_headers"
+cookie_analyzer = "Cookie-Analyzer/cookie_analyzer"
+tls_analyzer = "TLS-Analyzer/tls_analyzer"
+tech_detect = "Technology-Detection/tech_detect"
+endpoint_analyzer = "Endpoint-Analyzer/endpoint_analyzer"
+recon = "Reconnaissance/recon"
+config_auditor = "Configuration-Auditor/config_auditor"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
