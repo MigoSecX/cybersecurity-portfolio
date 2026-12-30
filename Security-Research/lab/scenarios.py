@@ -124,3 +124,53 @@ def weak_referer(s, r, fixed):
     else:
         ok = "app.lab.invalid" in referer
     return _change(s, r, r["body"]["email"]) if ok else (403, {})
+
+
+# ---------------------------------------------------------------- XSS
+import html as _html
+import json as _json
+import re as _re
+
+STATE["search_log"] = []
+STATE["bio"] = {"alice": "front-end dev", "bob": "backend dev"}
+
+
+def reflected_wrong_context(s, r, fixed):
+    """Encoded for HTML body text, then placed inside an unquoted attribute."""
+    query = r["body"]["q"]
+    text = _html.escape(query) if fixed else query
+    return 200, f'<input value={text}>' if not fixed else f'<input value="{_html.escape(query, True)}">'
+
+
+def stored_bio(s, r, fixed):
+    """A profile field is stored once, unescaped, and rendered on every later view."""
+    if r["method"] == "POST":
+        s["bio"][r["user"]] = r["body"]["bio"]
+        return 200, {}
+    bio = s["bio"][r["user"]]
+    return 200, f"<p>{bio}</p>" if not fixed else f"<p>{_html.escape(bio)}</p>"
+
+
+def json_content_type(s, r, fixed):
+    """An API mirrors input in JSON but the response is served as text/html, so the browser renders it."""
+    body = _json.dumps({"query": r["body"]["q"]})
+    content_type = "application/json" if fixed else "text/html"
+    return 200, (content_type, body)
+
+
+def allowlist_bypass(s, r, fixed):
+    """A naive <script> string filter is bypassed with an event handler."""
+    value = r["body"]["name"]
+    blocked = "<script" in value.lower() if not fixed else _re.search(r"<|>|on\w+\s*=", value, _re.IGNORECASE)
+    if blocked:
+        return 400, {}
+    return 200, f"<span>{value}</span>" if not fixed else f"<span>{_html.escape(value)}</span>"
+
+
+def dom_sink(s, r, fixed):
+    """Client code that writes a URL fragment into innerHTML instead of textContent."""
+    fragment = r["body"]["fragment"]
+    sink = "innerHTML" if not fixed else "textContent"
+    rendered = fragment if sink == "innerHTML" else _html.escape(fragment)
+    s["search_log"].append(fragment)
+    return 200, {"sink": sink, "rendered": rendered}
