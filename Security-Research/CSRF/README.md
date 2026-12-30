@@ -75,3 +75,7 @@ if not secrets.compare_digest(form.get("csrf_token", "").encode(), session.csrf_
 [mdn]: https://developer.mozilla.org/en/docs/Web/Security/Attacks/CSRF
 [cwe]: https://cwe.mitre.org/data/definitions/352.html
 [rfc]: https://www.rfc-editor.org/rfc/rfc9700.html
+
+## Advanced scenarios
+
+See [SCENARIOS.md](SCENARIOS.md): five further cases, each with a fix and a test.

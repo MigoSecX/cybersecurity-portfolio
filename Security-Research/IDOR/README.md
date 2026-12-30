@@ -85,3 +85,7 @@ reads.
 [cwe]: https://cwe.mitre.org/data/definitions/639.html
 [h1]: https://hackerone.com/reports/415081
 [vulners]: https://vulners.com/hackerone/H1:415081
+
+## Advanced scenarios
+
+See [SCENARIOS.md](SCENARIOS.md): five further cases, each with a fix and a test.
