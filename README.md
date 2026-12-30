@@ -1,8 +1,7 @@
 # Omar Mohamed Elsayed — Cybersecurity Portfolio
 
-Computer Engineering student focused on cybersecurity, penetration testing, and web application
-security. Interested in identifying security vulnerabilities, understanding attack techniques, and
-learning how to secure systems through practical testing and continuous research.
+Computer Engineering student focused on web application security, penetration testing and red team
+techniques, with 4 months of bug bounty hunting experience and hands-on, lab-based red team training.
 
 Built with AI assistance (Claude) as a study project: generated code and write-ups, reviewed and tested
 by me, and used to practice reading and validating real security tooling and findings rather than taking
@@ -18,29 +17,39 @@ them at face value.
 
 ## Technical skills
 
-- **Networking:** TCP/IP, OSI model, DNS, HTTP/HTTPS, ports, protocols, and network fundamentals.
-- **Linux:** command-line operations, file permissions, Bash scripting fundamentals, and system navigation.
-- **Web technologies:** HTML, CSS, JavaScript fundamentals, HTTP requests and responses, cookies,
-  sessions, APIs, JSON, CORS, and browser storage.
-- **Security tools:** Nmap for network scanning, Wireshark for network traffic analysis, and Burp Suite
-  for inspecting and testing web traffic.
-- **Programming & scripting:** Python fundamentals and JavaScript.
-- **Cybersecurity fundamentals:** cryptography, authentication, reconnaissance, vulnerability assessment
-  concepts, and security monitoring fundamentals.
+**Programming and scripting:** Python, JavaScript, Bash, C++
+
+**Web application security**
+- Bug bounty hunting: reconnaissance and testing of web applications within program scope.
+- HTTP, cookies, sessions, APIs, CORS and browser storage.
+- IDOR, CSRF and XSS testing.
+
+**Red team (hands-on, lab-based)**
+- Engagement planning, rules of engagement and threat intelligence.
+- Reconnaissance, initial access, phishing and password attacks.
+- Privilege escalation, persistence, lateral movement, pivoting and data exfiltration.
+- Windows internals and Active Directory attacks.
+- Antivirus, firewall, IDS/IPS and sandbox evasion concepts.
+
+**Networking and systems**
+- TCP/IP, OSI model, DNS, HTTP/HTTPS, ports and protocols.
+- Linux and Windows fundamentals.
+
+**Cybersecurity fundamentals:** cryptography, authentication, vulnerability assessment and security monitoring.
 
 ## Tools & technologies
 
-Kali Linux, Nmap, Wireshark, Burp Suite, Python, Git & GitHub.
+Kali Linux, Nmap, Wireshark, Burp Suite, Git and GitHub.
 
 ## Areas of interest
 
 Web application penetration testing, bug bounty hunting, vulnerability assessment, network security,
-ethical hacking.
+red teaming, ethical hacking.
 
 ## Current focus
 
 - Improving practical penetration testing skills.
-- Practicing web security testing in authorized lab environments.
+- Bug bounty hunting and web security testing on authorized targets.
 - Developing cybersecurity projects and documenting technical findings.
 - Expanding knowledge of common web vulnerabilities and security testing methodologies.
 
