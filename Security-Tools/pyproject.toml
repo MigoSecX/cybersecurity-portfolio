@@ -21,9 +21,10 @@ tech-detect = "tech_detect.core:main"
 endpoint-analyzer = "endpoint_analyzer.core:main"
 recon-inventory = "recon.core:main"
 config-auditor = "config_auditor.core:main"
+access-analyzer = "access_analyzer.core:main"
 
 [tool.setuptools]
-packages = ["sectools_common", "http_analyzer", "security_headers", "cookie_analyzer", "tls_analyzer", "tech_detect", "endpoint_analyzer", "recon", "config_auditor"]
+packages = ["sectools_common", "http_analyzer", "security_headers", "cookie_analyzer", "tls_analyzer", "tech_detect", "endpoint_analyzer", "recon", "config_auditor", "access_analyzer"]
 
 [tool.setuptools.package-dir]
 sectools_common = "common/sectools_common"
@@ -35,6 +36,7 @@ tech_detect = "Technology-Detection/tech_detect"
 endpoint_analyzer = "Endpoint-Analyzer/endpoint_analyzer"
 recon = "Reconnaissance/recon"
 config_auditor = "Configuration-Auditor/config_auditor"
+access_analyzer = "Access-Analyzer/access_analyzer"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

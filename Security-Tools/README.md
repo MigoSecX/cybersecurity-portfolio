@@ -15,6 +15,7 @@ bounded HTTP fetching and report writing, so safety rules are enforced in one pl
 | [Endpoint-Analyzer](Endpoint-Analyzer/README.md) | `endpoint-analyzer` | Inventories URLs that you list, within hosts that you declare. |
 | [Reconnaissance](Reconnaissance/README.md) | `recon-inventory` | Organizes hostname datasets and optionally records HTTP services. |
 | [Configuration-Auditor](Configuration-Auditor/README.md) | `config-auditor` | Offline review of one nginx configuration file. |
+| [Access-Analyzer](Access-Analyzer/README.md) | `access-analyzer` | Offline access control review of captures from your own test accounts. |
 
 ## Design decisions
 

@@ -8,7 +8,7 @@ techniques, with 4 months of bug bounty hunting experience, 23 valid reports on 
 | Folder | Contents |
 |---|---|
 | [`Security-Research/`](Security-Research/README.md) | Vulnerability write-ups (IDOR, CSRF, XSS) backed by a reproducible local lab, plus advanced bypass scenarios |
-| [`Security-Tools/`](Security-Tools/README.md) | Eight Python command-line tools for authorized web security assessments, with tests |
+| [`Security-Tools/`](Security-Tools/README.md) | Nine Python command-line tools for authorized web security assessments, with tests |
 | [`nmap/`](nmap/README.md) | Study notes on Nmap and TCP/IP fundamentals |
 
 ## Technical skills

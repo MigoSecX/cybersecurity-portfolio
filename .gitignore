@@ -8,3 +8,6 @@ build/
 r.json
 r.html
 out.csv
+*.har
+captures/
+report.html

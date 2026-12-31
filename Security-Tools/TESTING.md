@@ -29,3 +29,15 @@ Both have regression tests.
 
 Public internet targets, Windows and macOS, Python other than 3.12, IPv6 connections, and SSL 2/3.
 No coverage percentage was measured.
+
+## Access Analyzer added
+
+Run on 1 January 2027: Linux, Python 3.13. All targets were local.
+
+| Check | Result |
+|---|---|
+| `pytest` (Security-Tools) | 45 passed |
+| `ruff check .` | no findings |
+| `bandit -r common */*/core.py Access-Analyzer` | no issues reported |
+
+Not tested: real applications, or captures exported from a real browser or Burp.
