@@ -51,7 +51,7 @@ red teaming, ethical hacking.
 
 ## Connect with me
 
-- **GitHub:** [omarmohamedelsayed9009-web](https://github.com/omarmohamedelsayed9009-web)
+- **GitHub:** [MigoSecX](https://github.com/MigoSecX)
 
 ## Disclaimer
 
